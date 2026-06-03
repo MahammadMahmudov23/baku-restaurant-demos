@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baku Café & Restaurant Demos — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e14;--card:#17171f;--ink:#edecf2;--muted:#8e8ca0;--accent:#6d5cff;--line:rgba(255,255,255,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Outfit',sans-serif;font-weight:300;line-height:1.6}
+h1,h2,h3{font-family:'Syne',sans-serif;font-weight:700;letter-spacing:-.5px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+a{color:inherit;text-decoration:none}
+header{padding:90px 0 60px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(109,92,255,.18),transparent 60%)}
+.eyebrow{color:var(--accent);letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:18px}
+header h1{font-size:clamp(40px,7vw,72px);font-weight:800;line-height:1.02}
+header p{color:var(--muted);max-width:540px;margin:22px auto 0;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:30px 0 90px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.thumb{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-family:'Syne';font-weight:800;font-size:30px;letter-spacing:1px;position:relative}
+.t1{background:radial-gradient(ellipse at 50% 40%,#1c160d,#0d0b08);color:#e6c98a}
+.t2{background:linear-gradient(150deg,#e9c9a8,#b15f2f);color:#2c2620}
+.t3{background:repeating-conic-gradient(from 0deg at 50% 50%,#4d1818 0deg 18deg,#3a1212 18deg 36deg);color:#e8c478}
+.t4{background:#0c0c0c;color:#ffe600}
+.t5{background:radial-gradient(ellipse at 70% 30%,rgba(109,92,255,.4),#0a0a12);color:#9d8cff}
+.card-body{padding:24px 26px}
+.tagrow{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.pill{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:4px 10px;border-radius:20px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px;margin-bottom:18px}
+.open{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:500;font-size:15px}
+footer{border-top:1px solid var(--line);padding:40px 0;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Portfolio · Baku Market</div>
+    <h1>Café & Restaurant<br>Website Demos</h1>
+    <p>Five working concept sites for Baku food businesses — each a different design language, fully responsive, with menus, bookings, WhatsApp ordering and maps.</p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="grid">
+    <a class="card" href="01-saray-fine-dining/index.html">
+      <div class="thumb t1">SARAY</div>
+      <div class="card-body"><div class="tagrow"><span class="pill">Fine dining</span><span class="pill">Dark / Gold</span></div><h3>Saray — Modern Azerbaijani</h3><p>Elegant tasting-menu restaurant with table reservations.</p><span class="open">Open demo →</span></div>
+    </a>
+    <a class="card" href="02-qehve-cafe/index.html">
+      <div class="thumb t2">Qəhvə & Co.</div>
+      <div class="card-body"><div class="tagrow"><span class="pill">Specialty café</span><span class="pill">Warm / Minimal</span></div><h3>Qəhvə & Co. — Coffee Roastery</h3><p>Bright brunch café with online order form.</p><span class="open">Open demo →</span></div>
+    </a>
+    <a class="card" href="03-buta-evi-traditional/index.html">
+      <div class="thumb t3">BUTA EVİ</div>
+      <div class="card-body"><div class="tagrow"><span class="pill">Traditional</span><span class="pill">Rich / Cultural</span></div><h3>Buta Evi — Heritage Cuisine</h3><p>Family restaurant with full menu and reservations.</p><span class="open">Open demo →</span></div>
+    </a>
+    <a class="card" href="04-smash-lab-burger/index.html">
+      <div class="thumb t4">SMASH LAB</div>
+      <div class="card-body"><div class="tagrow"><span class="pill">Fast-casual</span><span class="pill">Bold / High-contrast</span></div><h3>Smash Lab — Burgers & Pizza</h3><p>Energetic delivery brand with fast-order flow.</p><span class="open">Open demo →</span></div>
+    </a>
+    <a class="card" href="05-altitude-rooftop/index.html">
+      <div class="thumb t5">ALTITUDE</div>
+      <div class="card-body"><div class="tagrow"><span class="pill">Lounge / Bar</span><span class="pill">Moody / Neon</span></div><h3>Altitude — Rooftop Lounge</h3><p>Nightlife venue with table booking by zone.</p><span class="open">Open demo →</span></div>
+    </a>
+    <div class="card" style="display:flex;align-items:center;justify-content:center;text-align:center;border-style:dashed">
+      <div class="card-body"><h3 style="color:var(--muted)">Your business here</h3><p>Each demo is built in 3–5 days, AI-assisted.</p></div>
+    </div>
+  </div>
+</div>
+<footer><div class="wrap">Demo portfolio · Built for the Baku market · 2026</div></footer>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buta Evi — Ənənəvi Azərbaycan Mətbəxi | Bakı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#3a1212; --deep2:#4d1818; --pom:#9e2b25; --pom-light:#c8453a;
+  --teal:#1f5e5b; --teal-light:#2f807c; --gold:#d4a24a; --gold-light:#e8c478;
+  --cream:#f5ead2; --paper:#fbf4e3; --ink:#2b1810;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Spectral',serif;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Marcellus',serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 26px}
+a{color:inherit;text-decoration:none}
+
+/* buta pattern divider */
+.buta-row{display:flex;justify-content:center;gap:18px;padding:18px 0}
+.buta-row span{color:var(--gold);font-size:20px;opacity:.7}
+
+nav{position:sticky;top:0;z-index:100;background:var(--deep);display:flex;justify-content:space-between;align-items:center;padding:16px 34px;border-bottom:3px solid var(--gold)}
+.logo{font-family:'Marcellus',serif;font-size:25px;color:var(--gold-light);letter-spacing:2px}
+.navlinks{display:flex;gap:30px;color:var(--cream);font-size:15px;letter-spacing:.5px}
+.navlinks a:hover{color:var(--gold-light)}
+.nav-cta{background:var(--pom);color:var(--cream);padding:10px 22px;border-radius:4px;font-size:14px;letter-spacing:1px;transition:.25s}
+.nav-cta:hover{background:var(--pom-light)}
+@media(max-width:800px){.navlinks{display:none}}
+
+.hero{background:linear-gradient(rgba(58,18,18,.92),rgba(58,18,18,.95)),repeating-conic-gradient(from 0deg at 50% 50%,var(--deep2) 0deg 18deg,var(--deep) 18deg 36deg);color:var(--cream);text-align:center;padding:110px 0 90px;position:relative;border-bottom:3px solid var(--gold)}
+.hero .eyebrow{color:var(--gold);letter-spacing:5px;text-transform:uppercase;font-size:13px;margin-bottom:24px}
+.hero h1{font-size:clamp(48px,9vw,104px);color:var(--cream);line-height:1;letter-spacing:1px}
+.hero h1 span{color:var(--gold-light)}
+.ornament{font-size:34px;color:var(--gold);margin:26px 0}
+.hero p{max-width:520px;margin:0 auto 34px;color:#e8d9b9;font-size:18px;font-style:italic}
+.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{padding:15px 32px;border-radius:4px;font-size:15px;letter-spacing:1px;transition:.25s;cursor:pointer;font-family:'Marcellus',serif}
+.btn-gold{background:var(--gold);color:var(--deep)}.btn-gold:hover{background:var(--gold-light)}
+.btn-out{border:1.5px solid var(--gold);color:var(--gold-light)}.btn-out:hover{background:rgba(212,162,74,.15)}
+
+section{padding:100px 0}
+.sec-head{text-align:center;margin-bottom:60px}
+.sec-head .eyebrow{color:var(--pom);letter-spacing:4px;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.sec-head h2{font-size:clamp(36px,5.5vw,58px);color:var(--deep)}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-frame{aspect-ratio:1;border:3px solid var(--gold);position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,var(--paper),#efe1c4)}
+.about-frame::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);opacity:.5}
+.about-frame .icn{font-size:130px;color:var(--pom)}
+.about h2{text-align:left;color:var(--deep);margin-bottom:24px}
+.about p{margin-bottom:20px;font-size:17px;color:#5a3d2e}
+.quote{border-left:3px solid var(--gold);padding-left:20px;font-style:italic;font-size:20px;color:var(--pom)}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:40px}}
+
+.menu{background:var(--deep);color:var(--cream);position:relative}
+.menu .sec-head h2{color:var(--cream)}
+.menu .sec-head .eyebrow{color:var(--gold)}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:50px 70px;max-width:980px;margin:0 auto}
+.mcat h3{font-family:'Marcellus',serif;color:var(--gold-light);font-size:26px;margin-bottom:8px;display:flex;align-items:center;gap:12px}
+.mcat h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.mitem{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dotted rgba(212,162,74,.3)}
+.mitem .nm{font-size:18px}
+.mitem .ds{font-size:13px;color:#c9b896;font-style:italic}
+.mitem .pr{color:var(--gold-light);font-family:'Marcellus',serif;font-size:19px;white-space:nowrap}
+@media(max-width:800px){.menu-cols{grid-template-columns:1fr;gap:40px}}
+
+.reserve{background:var(--paper)}
+.reserve-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.rinfo h2{text-align:left;color:var(--deep);margin-bottom:28px}
+.rline{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #e0d2b3}
+.rline .k{color:var(--pom);font-family:'Marcellus',serif;min-width:100px}
+.rfrm{background:var(--deep);padding:38px;border-radius:8px;border-top:4px solid var(--gold)}
+.rfrm h3{color:var(--gold-light);font-size:26px;margin-bottom:24px}
+.rfrm label{color:#d9c9a8;font-size:13px;letter-spacing:1px;display:block;margin-bottom:6px}
+.rfrm input,.rfrm select{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(212,162,74,.4);color:var(--cream);padding:13px 14px;font-family:'Spectral';font-size:15px;margin-bottom:16px;border-radius:4px}
+.rfrm input:focus,.rfrm select:focus{outline:none;border-color:var(--gold)}
+.rfrm option{background:var(--deep)}
+.rrow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rfrm button{width:100%;background:var(--pom);color:var(--cream);border:none;padding:15px;border-radius:4px;font-family:'Marcellus',serif;font-size:16px;letter-spacing:1px;cursor:pointer;transition:.25s}
+.rfrm button:hover{background:var(--pom-light)}
+.map-box{aspect-ratio:16/8;background:repeating-linear-gradient(45deg,#efe1c4,#efe1c4 16px,#e6d5b3 16px,#e6d5b3 32px);border:2px solid var(--gold);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin-top:24px}
+.map-box .pin{font-size:38px;color:var(--pom)}
+.map-box span{color:#6b4a36;font-style:italic}
+@media(max-width:800px){.reserve-grid{grid-template-columns:1fr;gap:40px}}
+
+footer{background:var(--deep2);color:var(--cream);text-align:center;padding:56px 0 36px;border-top:3px solid var(--gold)}
+footer .logo{font-size:28px;margin-bottom:12px}
+.fsocial{display:flex;gap:22px;justify-content:center;margin:20px 0;color:var(--gold-light)}
+.fsocial a:hover{color:var(--cream)}
+.copy{color:#c9b896;font-size:13px}
+
+.wa{position:fixed;bottom:24px;right:24px;z-index:200;background:var(--teal);color:var(--cream);padding:14px 22px;border-radius:50px;font-family:'Marcellus',serif;font-size:15px;letter-spacing:.5px;display:flex;gap:9px;align-items:center;box-shadow:0 12px 30px rgba(31,94,91,.5);transition:.25s;border:1px solid var(--gold)}
+.wa:hover{background:var(--teal-light)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">❋ BUTA EVİ</div>
+  <div class="navlinks"><a href="#about">Haqqımızda</a><a href="#menu">Menyu</a><a href="#reserve">Rezervasiya</a><a href="#contact">Əlaqə</a></div>
+  <a href="#reserve" class="nav-cta">Masa sifariş et</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Nəsimi rayonu · Bakı</div>
+    <h1>Buta <span>Evi</span></h1>
+    <div class="ornament">❋ ⚜ ❋</div>
+    <p>Nənələrimizin reseptləri, mis qazanlarda bişirilən plov və odun sobasında kabab. Authentic Azerbaijani feast, the way it has always been.</p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn btn-gold">Süfrə aç</a>
+      <a href="#menu" class="btn btn-out">Menyumuz</a>
+    </div>
+  </div>
+</header>
+
+<div class="buta-row"><span>❋</span><span>⚜</span><span>❋</span><span>⚜</span><span>❋</span></div>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-frame"><div class="icn">⚱</div></div>
+    <div class="about">
+      <div class="eyebrow" style="color:var(--pom);letter-spacing:4px;text-transform:uppercase;font-size:13px;margin-bottom:14px">Bizim hekayə</div>
+      <h2>Üç nəslin<br>süfrəsi</h2>
+      <p>Buta Evi 1998-ci ildən bəri ailə restoranıdır. Reseptlərimiz nənəmizdən gəlir — eyni mis qazanlar, eyni odun sobası, eyni səbir.</p>
+      <p>Hər plov dənə-dənə süzülür, hər kabab əllə tutulur. Burada tələsmək yoxdur — yalnız xalis Azərbaycan qonaqpərvərliyi.</p>
+      <p class="quote">"Süfrəmiz açıqdır, ürəyimiz geniş."</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Menyumuz</div>
+      <h2>Süfrə bərəkəti</h2>
+    </div>
+    <div class="menu-cols">
+      <div class="mcat">
+        <h3>Plovlar</h3>
+        <div class="mitem"><div><div class="nm">Şah Plov</div><div class="ds">Quzu, qazmaq, qaysı, kişmiş</div></div><div class="pr">38 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Toyuq Plov</div><div class="ds">Sarı düyü, narşərab</div></div><div class="pr">26 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Sülü Plov</div><div class="ds">Qovurma, şabalıd</div></div><div class="pr">32 ₼</div></div>
+      </div>
+      <div class="mcat">
+        <h3>Kabablar</h3>
+        <div class="mitem"><div><div class="nm">Tikə Kabab</div><div class="ds">Quzu, sumaq, soğan</div></div><div class="pr">28 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Lülə Kabab</div><div class="ds">Çəkilmiş ət, kömür közü</div></div><div class="pr">24 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Toyuq Kabab</div><div class="ds">Marinad, közərmiş bibər</div></div><div class="pr">22 ₼</div></div>
+      </div>
+      <div class="mcat">
+        <h3>Başlanğıclar</h3>
+        <div class="mitem"><div><div class="nm">Dolma</div><div class="ds">Yarpaq dolması, qatıq</div></div><div class="pr">16 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Piti</div><div class="ds">Saxsı qazanda, noxud</div></div><div class="pr">18 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Qutab</div><div class="ds">Ət / göyərti, 3 ədəd</div></div><div class="pr">12 ₼</div></div>
+      </div>
+      <div class="mcat">
+        <h3>Şirniyyat & İçki</h3>
+        <div class="mitem"><div><div class="nm">Paxlava</div><div class="ds">Qoz, bal şərbəti</div></div><div class="pr">9 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Şəkərbura</div><div class="ds">Qoz, hil</div></div><div class="pr">8 ₼</div></div>
+        <div class="mitem"><div><div class="nm">Armudu çay</div><div class="ds">Dəmləmə, mürəbbə ilə</div></div><div class="pr">5 ₼</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Rezervasiya · Əlaqə</div>
+      <h2>Süfrəmizə dəvətlisiniz</h2>
+    </div>
+    <div class="reserve-grid">
+      <div class="rinfo" id="contact">
+        <h2 style="font-size:32px">Bizi tapın</h2>
+        <div class="rline"><div class="k">Ünvan</div><div>Nizami küç. 67, Nəsimi, Bakı</div></div>
+        <div class="rline"><div class="k">Saatlar</div><div>Hər gün · 11:00 – 23:30</div></div>
+        <div class="rline"><div class="k">Telefon</div><div>+994 12 598 22 14</div></div>
+        <div class="rline"><div class="k">Otaqlar</div><div>Ailə kabinələri · 60 nəfərlik zal</div></div>
+        <div class="map-box"><div class="pin">⚲</div><span>Nizami küç. 67 · Nəsimi rayonu</span></div>
+      </div>
+      <div class="rfrm">
+        <h3>Masa sifarişi</h3>
+        <form onsubmit="event.preventDefault();this.reset();alert('Çox sağ olun! Rezervasiyanız qəbul olundu. Tezliklə sizə zəng edəcəyik.');">
+          <label>Ad Soyad</label><input required placeholder="Adınız">
+          <div class="rrow">
+            <div><label>Telefon</label><input required type="tel" placeholder="+994 ..."></div>
+            <div><label>Qonaq sayı</label><select><option>2 nəfər</option><option>3–4 nəfər</option><option>5–8 nəfər</option><option>Tədbir (10+)</option></select></div>
+          </div>
+          <div class="rrow">
+            <div><label>Tarix</label><input required type="date"></div>
+            <div><label>Saat</label><input required type="time"></div>
+          </div>
+          <label>Qeyd (ad günü, kabinə və s.)</label><input placeholder="Xüsusi istəkləriniz">
+          <button type="submit">Rezervasiyanı göndər</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">❋ BUTA EVİ</div>
+  <p style="color:#d9c9a8;font-style:italic">Ənənəvi Azərbaycan mətbəxi · 1998-dən bəri</p>
+  <div class="fsocial"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TripAdvisor</a></div>
+  <div class="copy">© 2026 Buta Evi · Nizami küç. 67, Nəsimi, Bakı · +994 12 598 22 14</div>
+</footer>
+
+<a href="https://wa.me/994125982214" class="wa" target="_blank">✆ WhatsApp ilə əlaqə</a>
+</body>
+</html>
